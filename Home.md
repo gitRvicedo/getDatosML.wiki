@@ -4,9 +4,9 @@ Welcome to the getDatosML wiki!
 
 ## Te permite obtener todos los ítems publicados por SELLER_ID y SITE_ID
 
-1 - Ingresamos en vendedor que estamos buscando (Para este caso seller: 179571326, site:MLA) 
+1 - Ingresamos en vendedor que estamos buscando (Seller: 179571326) 
 
-2 - luego, ingresamos el lugar.  
+2 - luego, ingresamos el lugar. (Site:MLA)
 
 3 - Hacemos click en buscar
 
